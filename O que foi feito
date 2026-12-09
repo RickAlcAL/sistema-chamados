@@ -35,8 +35,6 @@ Ainda falta (depende dos outros): testar os /indicadores
 
 Emily
 
-João Pedro
-
 Yasmin
 
 João Gabriel
@@ -58,7 +56,7 @@ usuariodto.Response agora devolve perfil e ativo
 Para os outros módulos: todos os endpoints (exceto /cadastro) agora exigem login. Use @PreAuthorize("hasRole('TECNICO')") ou @AuthenticationPrincipal usuariodetails logado nos controllers
 
 
-Jão Preto (Chamados - núcleo)
+João Pedro (Chamados - núcleo)
 Entities: chamado, grupo, prioridade + enums statuschamado (ABERTO, EM_ATENDIMENTO, FECHADO) e tipogrupo (PRODUCAO, ADMINISTRATIVO). Tabelas com os nomes de colunas que o indicadorrepository já espera
 DTO chamadodto, repositories chamadorepository, gruporepository, prioridaderepository, service chamadoservice, controllers chamadocontroller e catalogocontroller
 catalogoseeder: cria os grupos N1/N2/N3/ADM e as prioridades BAIXA(72h)/MEDIA(24h)/ALTA(8h)/CRITICA(4h) se as tabelas estiverem vazias
